@@ -1,4 +1,5 @@
 Adding a new field transformation algorithm to the IRMT plugin is quite straightforward.
+
 Let's call such new algorithm NEW_ALG.
 It is sufficient to define a new decorated function to `svir/calculations/transformation_algs.py`,
 as in the following example:
