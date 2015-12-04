@@ -20,7 +20,7 @@ as in the following example:
     # (and accumulate invalid input values if present)
     for x in input_list:
         try:
-            output = someoperationinvolvingx
+            output = someoperation(x)
         except:
             output = QPyNullVariant(float)
             invalid_input_values.append(x)
